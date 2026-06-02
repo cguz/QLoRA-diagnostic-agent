@@ -6,6 +6,8 @@ A lightweight LLM (~2B parameters) is often too general to reliably act as a dom
 Raw hardware machine telemetry diagnostics like `CPU_TEMP=92°C, RAM=98%, ERR=0x4F` means nothing to a base model.  
 We need to teach it.
 
+![QLoRA vs Full Fine-Tuning comparison](./img/qlora_vs_fullft.png)
+
 ## Memory Footprint
 
 ```
